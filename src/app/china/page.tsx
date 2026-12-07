@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Doing Business in China | Market Entry Strategy & Commercial Advisory",
+  title: "China Market Entry Services & Advisory",
   description:
     "Expert China market entry strategy and commercial advisory. 27 years helping international companies build customers, sales channels, and revenue in China. Market assessment, distributor partnerships, regulatory compliance, and fractional leadership.",
   keywords: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "regulatory compliance China",
   ],
   openGraph: {
-    title: "Doing Business in China | Market Entry Strategy | Central Orbit",
+    title: "China Market Entry Services & Commercial Advisory | Central Orbit",
     description:
       "27 years of hands-on experience helping international companies build customers, sales channels, and revenue in China.",
     type: "website",
@@ -128,42 +128,6 @@ const faqs = [
 
 export default function ChinaPage() {
   // Schema.org JSON-LD markup
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Central Orbit",
-    url: "https://www.central-orbit.com",
-    logo: "https://www.central-orbit.com/favicon.svg",
-    description:
-      "Commercial advisory and execution for international companies building customers, channels and revenue in China and Latin America.",
-    sameAs: [
-      "https://www.central-orbit.com",
-    ],
-    address: [
-      {
-        "@type": "PostalAddress",
-        streetAddress: "17th Floor, Building A, Tsinghua Tongfang Hi-Tech Plaza",
-        addressLocality: "Beijing",
-        postalCode: "100083",
-        addressCountry: "CN",
-        name: "Beijing Office",
-      },
-      {
-        "@type": "PostalAddress",
-        streetAddress: "Bv. España 1087",
-        addressLocality: "Montevideo",
-        postalCode: "11800",
-        addressCountry: "UY",
-        name: "Montevideo Office",
-      },
-    ],
-    contactPoint: {
-      "@type": "ContactPoint",
-      contactType: "Business Development",
-      email: "info@central-orbit.com",
-    },
-  };
-
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -217,10 +181,6 @@ export default function ChinaPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
-      <script
-        type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
       <script
@@ -253,6 +213,15 @@ export default function ChinaPage() {
             <p className="mt-6 text-xl md:text-2xl text-white font-light max-w-2xl">
               27 years of hands-on experience helping international companies build customers, sales channels, and revenue in China through market entry strategy, commercial advisory, and trusted local partnerships.
             </p>
+          </FadeIn>
+          <FadeIn delay={0.3}>
+            <Link
+              href="/doing-business-in-china"
+              className="mt-8 inline-flex items-center gap-2 text-white font-medium border-b border-white/60 hover:border-white pb-1"
+            >
+              Read our practical guide to doing business in China
+              <ArrowRight size={18} />
+            </Link>
           </FadeIn>
         </div>
       </section>

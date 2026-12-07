@@ -11,6 +11,10 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
+  title: {
+    absolute:
+      "Central Orbit | China & Latin America Market Entry Advisory",
+  },
   alternates: { canonical: "/" },
 };
 
