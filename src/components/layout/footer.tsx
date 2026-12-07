@@ -38,6 +38,14 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/doing-business-in-china"
+                  className="text-sm text-text-light hover:text-primary transition-colors"
+                >
+                  Guide: Doing Business in China
+                </Link>
+              </li>
             </ul>
           </div>
 
